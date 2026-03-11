@@ -10,9 +10,7 @@
         }
     },
     "scripts": {
-        "build": "svelte-package -i src/lib -o dist/lib",
-        "build:workaround": "svelte-package -i src/lib -o dist/lib && node scripts/cleanup.mjs",
-        "repro": "node scripts/repro.mjs"
+        "build": "svelte-package -i src/lib -o dist/lib"
     },
     "devDependencies": {
         "@sveltejs/package": "^2.0.0",
